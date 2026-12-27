@@ -1,0 +1,50 @@
+{
+  "demo_only": true,
+  "notice": "All entries are fictional sample data for demonstrations. They are not real job openings.",
+  "jobs": [
+    {
+      "id": "python-developer",
+      "sample_only": true,
+      "title": "Python Developer",
+      "company": "Example Code Studio (Fictional)",
+      "location": "Hyderabad, India",
+      "job_type": "full_time",
+      "skills": ["Python", "Django", "REST APIs", "SQL"],
+      "description": "Fictional sample listing for a fresher Python Developer. Demonstration data only; this is not a real job opening.",
+      "sample_application_url": "https://example.com/demo-application/python-developer"
+    },
+    {
+      "id": "full-stack-developer",
+      "sample_only": true,
+      "title": "Full Stack Developer",
+      "company": "SampleStack Labs (Fictional)",
+      "location": "Bengaluru, India",
+      "job_type": "full_time",
+      "skills": ["JavaScript", "React", "Node.js", "PostgreSQL"],
+      "description": "Fictional sample listing for a junior Full Stack Developer. Demonstration data only; this is not a real job opening.",
+      "sample_application_url": "https://example.com/demo-application/full-stack-developer"
+    },
+    {
+      "id": "ai-ml-intern",
+      "sample_only": true,
+      "title": "AI/ML Intern",
+      "company": "Demo AI Research (Fictional)",
+      "location": "Remote, India",
+      "job_type": "internship",
+      "skills": ["Python", "Machine Learning", "PyTorch", "Data Analysis"],
+      "description": "Fictional sample internship listing for an AI/ML Intern. Demonstration data only; this is not a real job opening.",
+      "sample_application_url": "https://example.com/demo-application/ai-ml-intern"
+    },
+    {
+      "id": "data-analyst",
+      "sample_only": true,
+      "title": "Data Analyst",
+      "company": "Example Insights (Fictional)",
+      "location": "Pune, India",
+      "job_type": "full_time",
+      "skills": ["SQL", "Python", "Power BI", "Excel"],
+      "description": "Fictional sample listing for an entry-level Data Analyst. Demonstration data only; this is not a real job opening.",
+      "sample_application_url": "https://example.com/demo-application/data-analyst"
+    }
+  ]
+}

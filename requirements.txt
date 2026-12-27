@@ -1,0 +1,7 @@
+python-telegram-bot
+google-genai
+python-dotenv
+httpx
+APScheduler>=3.10,<4
+tzdata>=2024.1
+pypdf>=5,<7
